@@ -1,55 +1,69 @@
-# Recruiting Pipeline Analytics
 
-A small business analytics / data engineering project built from a real recruiting tracker for a life insurance office. The workbook tracks candidate status across the hiring funnel, including outreach, interview scheduling, interview completion, offers, and licensing steps.
+---
 
-## What this project does
+## 🔄 Pipeline Workflow
 
-- Extracts data from the Excel recruiting tracker
-- Cleans and standardizes candidate status fields with pandas
-- Loads the data into a SQLite database
-- Exports a private cleaned CSV for local use
-- Exports a public anonymized CSV for GitHub-safe sharing
-- Generates a simple KPI report for funnel visibility
+1. Ingest Excel recruiting tracker  
+2. Clean and normalize messy data  
+3. Standardize recruiting stages (contact → interview → offer → onboarding)  
+4. Load structured data into SQLite database  
+5. Generate aggregated metrics and analysis  
+6. Export anonymized dataset for safe sharing  
 
-## Why this is useful for business analyst and data engineering roles
+---
 
-- Shows process analysis and workflow thinking
-- Demonstrates data cleaning and transformation
-- Uses SQL for storage and reporting
-- Keeps raw personal data private and produces an anonymized public dataset
+## 📉 Example Analysis
 
-## File structure
+The project calculates funnel metrics such as:
 
-```text
-recruiting_pipeline_project/
-├── src/
-│   ├── pipeline.py
-│   └── analyze.py
-├── sql/
-│   └── schema.sql
-├── reports/
-│   └── summary.md
-├── data/
-│   ├── raw/
-│   ├── processed/
-│   └── public/
-└── requirements.txt
-```
+- Candidate conversion rates  
+- Interview completion rates  
+- Offer acceptance rates  
+- Onboarding progression  
 
-## How to run
+See:
+- `reports/analysis.csv` for aggregated results  
+- `reports/summary.md` for pipeline metrics  
 
-```bash
-pip install -r requirements.txt
-python src/pipeline.py "/path/to/Intern Interview Tracking.xlsx"
-python src/analyze.py
-```
+---
 
-## Notes
+## 🔐 Data Privacy
 
-- Do not upload the raw workbook to a public GitHub repo.
-- Keep the private CSV and SQLite database local.
-- Use the anonymized public export and summary report for your portfolio.
+This project uses real-world data, but:
 
-## Suggested resume bullet
+- Personal identifiers (names, emails, phone numbers) are excluded  
+- Raw data files are not included in this repository  
+- Only anonymized outputs are shared  
 
-- Built a recruiting pipeline analytics project in Python and SQL to clean an Excel-based candidate tracker, standardize funnel stages, and generate summary metrics for outreach, interviews, offers, and onboarding readiness.
+---
+
+## 🎯 What I Learned
+
+- How to transform unstructured operational data into a structured dataset  
+- How to build a lightweight ETL pipeline using Python and SQL  
+- How to analyze business processes using data  
+- How to identify bottlenecks in real-world systems  
+
+---
+
+## 📌 Future Improvements
+
+- Add SQL-based analytical queries  
+- Build an interactive dashboard (Tableau or Power BI)  
+- Track time-to-hire and retention metrics  
+- Improve data completeness (cohort tracking, timestamps)  
+
+---
+
+## 💡 Author
+
+Independent Business Analyst / Data Enthusiast  
+Focused on business analytics, data engineering, and process optimization
+## 🗃️ SQL Analysis
+
+The project includes reusable SQL queries for:
+- overall pipeline counts
+- funnel conversion rates
+- cohort breakdowns
+- stage completion analysis
+- bottleneck identification
