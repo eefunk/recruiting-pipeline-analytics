@@ -1,7 +1,7 @@
 
 ---
 
-## 🔄 Pipeline Workflow
+## Pipeline Workflow
 
 1. Ingest Excel recruiting tracker  
 2. Clean and normalize messy data  
@@ -46,19 +46,13 @@ This project uses real-world data, but:
 
 ---
 
-## 📌 Future Improvements
+## 💡 Author
 
-- Add SQL-based analytical queries  
-- Build an interactive dashboard (Tableau or Power BI)  
-- Track time-to-hire and retention metrics  
-- Improve data completeness (cohort tracking, timestamps)  
+Independent Business Analyst / Data Enthusiast 
+Focused on business analytics, data engineering, and process optimization
 
 ---
 
-## 💡 Author
-
-Independent Business Analyst / Data Enthusiast  
-Focused on business analytics, data engineering, and process optimization
 ## 🗃️ SQL Analysis
 
 The project includes reusable SQL queries for:
